@@ -11,10 +11,11 @@ Aktualnie pracuje jako Fullstack Web Developer tworząc w stacku jQuery, OOP PHP
 
 * Bazy danych:
     * MySQL, 
-    * SQL
+    * SQL,
+    * Postgresql
 
 * Layout:
-    * CSS
+    * CSS/SCSS
     * Bootstrap
     * Tailwind
 
@@ -29,7 +30,4 @@ Aktualnie pracuje jako Fullstack Web Developer tworząc w stacku jQuery, OOP PHP
 * Backend:
     * PHP
     * Laravel
-
-## Portfolio
-
-* [awawrzyniak.pl](http://awawrzyniak.pl/)
+    * Python
